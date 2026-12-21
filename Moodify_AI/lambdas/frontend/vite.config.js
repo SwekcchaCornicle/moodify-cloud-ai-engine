@@ -6,6 +6,7 @@ export default defineConfig({
 
   server: {
     port: 3000,
+    allowedHosts: [".westus3.adcproxy.io"],
     proxy: {
       "/api": {
         target: "https://REPLACE_WITH_API_GATEWAY_URL",  // ← hardcode a placeholder, no process.env here
